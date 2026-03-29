@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AiRobotiX Holdings | Strategic Industrial Group</title>
+    <style>
+        :root {
+            --bg: #0a0c10;
+            --accent: #00ff9d;
+            --text: #f0f2f5;
+            --dim: #94a3b8;
+            --border: #1e293b;
+        }
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Times New Roman', serif;
+            margin: 0;
+            line-height: 1.5;
+            letter-spacing: 0.02em;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 40px;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 120px;
+        }
+        .logo {
+            font-family: sans-serif;
+            font-weight: 900;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+        }
+        .logo span { color: var(--accent); }
+        nav { display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
+        nav a {
+            color: var(--dim);
+            text-decoration: none;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-family: sans-serif;
+        }
+        
+        .hero { margin-bottom: 140px; }
+        .hero-label {
+            font-family: sans-serif;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            color: var(--accent);
+            letter-spacing: 5px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-size: 5rem;
+            line-height: 0.95;
+            margin: 0;
+            font-weight: 400;
+            max-width: 900px;
+            color: #fff;
+        }
+        .hero-p {
+            font-size: 1.25rem;
+            color: var(--dim);
+            max-width: 650px;
+            margin-top: 40px;
+            font-family: sans-serif;
+            font-weight: 300;
+        }
+
+        .section-title {
+            font-family: sans-serif;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            color: var(--dim);
+            letter-spacing: 4px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 15px;
+            margin-bottom: 50px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 60px;
+            margin-bottom: 140px;
+        }
+        .division h3 {
+            font-size: 1.8rem;
+            font-weight: 400;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .division p {
+            font-family: sans-serif;
+            font-size: 0.9rem;
+            color: var(--dim);
+            line-height: 1.7;
+        }
+
+        .mandate-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 100px;
+            margin-bottom: 140px;
+        }
+        .mandate-text { font-size: 1.1rem; color: var(--dim); font-family: sans-serif; }
+        .mandate-list { list-style: none; padding: 0; }
+        .mandate-list li {
+            font-size: 2.5rem;
+            border-bottom: 1px solid var(--border);
+            padding: 20px 0;
+            color: #fff;
+        }
+
+        .lang-switch { margin-top: 40px; }
+        .lang-switch span { 
+            cursor: pointer; 
+            margin-right: 20px; 
+            color: var(--dim); 
+            font-family: sans-serif; 
+            font-size: 0.8rem; 
+            font-weight: bold;
+        }
+        .lang-switch span.active { color: var(--accent); }
+
+        .protocol {
+            background: #000;
+            border: 1px solid var(--border);
+            padding: 80px;
+            text-align: center;
+        }
+        .btn {
+            display: inline-block;
+            background: #fff;
+            color: #000;
+            padding: 20px 50px;
+            text-decoration: none;
+            font-family: sans-serif;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+        }
+        
+        footer {
+            margin-top: 100px;
+            display: flex;
+            justify-content: space-between;
+            font-family: sans-serif;
+            font-size: 0.65rem;
+            color: #334155;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">AiRoboti<span>X</span></div>
+            <nav>
+                <a href="#" data-t="nav_1">Mandate</a>
+                <a href="#" data-t="nav_2">Portfolio</a>
+                <a href="#" data-t="nav_3">Governance</a>
+                <a href="#" data-t="nav_4">Protocol</a>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <div class="hero-label" data-t="sub">Technological Sovereignty Holdings</div>
+            <h1 data-t="h1">Strategic Infrastructure & Material Intelligence</h1>
+            <p class="hero-p" data-t="p1">Architecting sovereign AI ecosystems and high-performance industrial supply chains for institutional partners in the Global South.</p>
+            
+            <div class="lang-switch">
+                <span class="active" onclick="setLang('en')">EN</span>
+                <span onclick="setLang('zh')">ZH</span>
+                <span onclick="setLang('ru')">RU</span>
+            </div>
+        </section>
+
+        <div class="section-title" data-t="sec1">Core Mandate / 2026-2030</div>
+        <div class="mandate-grid">
+            <div class="mandate-text" data-t="m_p">We operate at the intersection of extreme-scale compute and industrial matter. Our mandate is to secure technological autonomy for emerging economic hubs through proprietary infrastructure and material R&D.</div>
+            <ul class="mandate-list">
+                <li data-t="m1">Sovereign AI Infrastructure</li>
+                <li data-t="m2">Energy & Material R&D</li>
+                <li data-t="m3">Decision Intelligence Systems</li>
+            </ul>
+        </div>
+
+        <div class="section-title" data-t="sec2">Domains of Expertise</div>
+        <div class="grid">
+            <div class="division">
+                <h3 data-t="d1_h">Compute Stacks</h3>
+                <p data-t="d1_p">Tier-1 GPU infrastructure deployment. Private data centers engineered for industrial-grade AI workloads and sovereign data residency.</p>
+            </div>
+            <div class="division">
+                <h3 data-t="d2_h">Material Resilience</h3>
+                <p data-t="d2_p">Strategic supply of high-purity metal powders for additive manufacturing. R&D in materials for extreme energy and orbital systems.</p>
+            </div>
+            <div class="division">
+                <h3 data-t="d3_h">Synthetic Strategy</h3>
+                <p data-t="d3_p">Multi-agent intelligence frameworks for cross-border trade orchestration, risk modeling, and large-scale industrial optimization.</p>
+            </div>
+        </div>
+
+        <section class="protocol">
+            <div class="hero-label" style="margin-bottom:40px;" data-t="gov_h">Institutional Governance</div>
+            <p style="font-family:sans-serif; color:var(--dim); max-width:600px; margin: 0 auto 50px auto;" data-t="gov_p">AiRobotiX operates under strict multi-jurisdictional compliance protocols. We engage exclusively with sovereign entities, institutional funds, and family offices.</p>
+            <a href="mailto:partnerships@airobotix.sg" class="btn" data-t="cta">Initiate Protocol</a>
+        </section>
+
+        <footer>
+            <span>AiRobotiX Strategic Group</span>
+            <span data-t="loc">Singapore / MENA / SE Asia</span>
+            <span>Est. 2026</span>
+            <span>Confidentiality Guaranteed</span>
+        </footer>
+    </div>
+
+    <script>
+        const i18n = {
+            en: {
+                nav_1: "Mandate", nav_2: "Portfolio", nav_3: "Governance", nav_4: "Protocol",
+                sub: "Technological Sovereignty Holdings",
+                h1: "Strategic Infrastructure & Material Intelligence",
+                p1: "Architecting sovereign AI ecosystems and high-performance industrial supply chains for institutional partners.",
+                sec1: "Core Mandate / 2026-2030",
+                m_p: "We operate at the intersection of extreme-scale compute and industrial matter.",
+                m1: "Sovereign AI Infrastructure", m2: "Energy & Material R&D", m3: "Decision Intelligence Systems",
+                sec2: "Domains of Expertise",
+                d1_h: "Compute Stacks", d1_p: "Tier-1 GPU infrastructure deployment for industrial-grade AI workloads.",
+                d2_h: "Material Resilience", d2_p: "High-purity metal powders for additive manufacturing and energy systems.",
+                d3_h: "Synthetic Strategy", d3_p: "Multi-agent intelligence for trade orchestration and risk modeling.",
+                gov_h: "Institutional Governance", gov_p: "Engaging exclusively with sovereign entities and institutional funds.",
+                cta: "Initiate Protocol", loc: "Singapore / MENA / SE Asia"
+            },
+            ru: {
+                nav_1: "Мандат", nav_2: "Портфель", nav_3: "Комплаенс", nav_4: "Протокол",
+                sub: "Холдинг Технологического Суверенитета",
+                h1: "Стратегическая Инфраструктура и Интеллект Материи",
+                p1: "Проектирование суверенных AI-экосистем и высокотехнологичных индустриальных цепочек для институциональных партнеров.",
+                sec1: "Ключевой мандат / 2026-2030",
+                m_p: "Мы работаем на стыке экстремальных вычислений и промышленного материаловедения.",
+                m1: "Суверенная AI-инфраструктура", m2: "R&D Энергии и Материалов", m3: "Системы Интеллектуальных Решений",
+                sec2: "Области экспертизы",
+                d1_h: "Вычислительные стеки", d1_p: "Развертывание GPU-инфраструктуры первого уровня для индустриальных AI-нагрузок.",
+                d2_h: "Устойчивость материалов", d2_p: "Поставки металлических порошков высокой чистоты для аддитивного производства и энергетики.",
+                d3_h: "Синтетическая стратегия", d3_p: "Мультиагентные системы для торговой оркестрации и моделирования рисков.",
+                gov_h: "Институциональное управление", gov_p: "Взаимодействие исключительно с государственными структурами и институциональными фондами.",
+                cta: "Запустить протокол", loc: "Сингапур / Ближний Восток / ЮВА"
+            },
+            zh: {
+                nav_1: "授权", nav_2: "组合", nav_3: "治理", nav_4: "协议",
+                sub: "技术主权控股集团",
+                h1: "战略基础设施与材料智能",
+                p1: "为机构合作伙伴构建主权人工智能生态系统和高性能工业供应链。",
+                sec1: "核心授权 / 2026-2030",
+                m_p: "我们专注于大规模计算与工业材料的交叉领域。",
+                m1: "主权 AI 基础设施", m2: "能源与材料研发", m3: "决策智能系统",
+                sec2: "专业领域",
+                d1_h: "计算堆栈", d1_p: "部署用于工业级 AI 工作负载的一线 GPU 基础设施。",
+                d2_h: "材料韧性", d2_p: "用于增材制造和能源系统的高纯度金属粉末。",
+                d3_h: "合成策略", d3_p: "用于贸易编排和风险建模的多智能体情报框架。",
+                gov_h: "机构治理", gov_p: "仅与主权实体、机构基金和家族办公室合作。",
+                cta: "启动协议", loc: "新加坡 / 中东 / 东南亚"
+            }
+        };
+
+        function setLang(lang) {
+            document.querySelectorAll('[data-t]').forEach(el => {
+                const key = el.getAttribute('data-t');
+                el.innerText = i18n[lang][key];
+            });
+            document.querySelectorAll('.lang-switch span').forEach(s => s.classList.remove('active'));
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
